@@ -1,0 +1,350 @@
+id,nombre,categoria,talla,precio,stock
+1,"Cinturón Running",Running,M,29,12
+2,"Malla Corta Compresion",Gimnasio,S,24,8
+3,"Sudadera Termica Entreno",Fitness,L,44,12
+4,"Pantalon Corto Futbol",Futbol,M,19,25
+8,Camiseta,Tennis,L,40,20
+9,"Camiseta Tirantes Aero",Running,XS,20,8
+10,"Pantalon Corto Running Urban",Running,M,22,47
+11,"Malla Larga Termica Lite",Running,L,34,27
+12,"Zapatilla Entreno Asfalto Essential",Running,M,71,13
+13,"Calcetines Compresion Alto 2026",Running,L,13,1
+14,"Cortavientos Ligero Flex",Running,S,50,41
+15,"Malla Corta Compresion Max",Gimnasio,M,27,14
+16,"Camiseta Manga Corta Gym Pro",Gimnasio,M,26,51
+17,"Pantalon Jogger Entreno Aero",Gimnasio,M,41,10
+18,"Guantes Gimnasio Agarre Urban",Gimnasio,XS,18,17
+19,"Cinturon Lumbar Entreno Lite",Gimnasio,XL,22,48
+20,"Sudadera Capucha Gym Essential",Gimnasio,S,37,24
+21,"Sudadera Termica Entreno 2026",Fitness,S,43,22
+22,"Legging Cintura Alta Flex",Fitness,XL,30,2
+23,"Top Entreno Sujecion Alta Max",Fitness,XS,28,7
+24,"Chaqueta Rompevientos Pro",Fitness,XS,42,18
+25,"Camiseta Transpirable Fit Aero",Fitness,M,26,55
+26,"Pantalon Corto Futbol Urban",Futbol,M,24,45
+27,"Camiseta Entreno Futbol Lite",Futbol,M,24,14
+28,"Espinilleras Ligeras Essential",Futbol,XL,21,54
+29,"Medias Futbol Altas 2026",Futbol,XL,15,24
+30,"Chandal Entreno Futbol Flex",Futbol,S,56,53
+31,"Cortavientos Impermeable Max",Trail,M,55,22
+32,"Zapatilla Trail Agarre Pro",Trail,M,120,44
+33,"Camiseta Trail Manga Larga Aero",Trail,XS,37,38
+34,"Pantalon Pirata Trail Urban",Trail,S,32,46
+35,"Chaleco Cortavientos Trail Lite",Trail,XS,42,24
+36,"Top Deportivo Sujecion Media Essential",Yoga,M,32,40
+37,"Legging Yoga Suave 2026",Yoga,XL,36,43
+38,"Camiseta Holgada Yoga Flex",Yoga,XL,31,49
+39,"Sudadera Ligera Yoga Max",Yoga,XL,35,2
+40,"Pantalon Corto Padel Pro",Padel,S,24,4
+41,"Polo Tecnico Padel Aero",Padel,S,40,36
+42,"Falda Pantalon Padel Urban",Padel,XL,28,41
+43,"Sudadera Padel Confort Lite",Padel,XL,43,58
+44,"Camiseta Tecnica Essential",Running,S,29,16
+45,"Camiseta Tirantes 2026",Running,XS,20,35
+46,"Pantalon Corto Running Flex",Running,L,25,37
+47,"Malla Larga Termica Max",Running,L,52,25
+48,"Zapatilla Entreno Asfalto Pro",Running,XL,83,8
+49,"Calcetines Compresion Alto Aero",Running,S,13,48
+50,"Cortavientos Ligero Urban",Running,XS,70,9
+51,"Malla Corta Compresion Lite",Gimnasio,L,22,43
+52,"Camiseta Manga Corta Gym Essential",Gimnasio,L,26,24
+53,"Pantalon Jogger Entreno 2026",Gimnasio,XL,38,29
+54,"Guantes Gimnasio Agarre Flex",Gimnasio,S,16,35
+55,"Cinturon Lumbar Entreno Max",Gimnasio,XS,29,7
+56,"Sudadera Capucha Gym Pro",Gimnasio,L,55,48
+57,"Sudadera Termica Entreno Aero",Fitness,L,54,21
+58,"Legging Cintura Alta Urban",Fitness,L,30,10
+59,"Top Entreno Sujecion Alta Lite",Fitness,XS,21,46
+60,"Chaqueta Rompevientos Essential",Fitness,M,47,32
+61,"Camiseta Transpirable Fit 2026",Fitness,S,25,6
+62,"Pantalon Corto Futbol Flex",Futbol,XL,20,40
+63,"Camiseta Entreno Futbol Max",Futbol,XS,36,9
+64,"Espinilleras Ligeras Pro",Futbol,XS,19,34
+65,"Medias Futbol Altas Aero",Futbol,M,15,38
+66,"Chandal Entreno Futbol Urban",Futbol,M,58,7
+67,"Cortavientos Impermeable Lite",Trail,L,85,53
+68,"Zapatilla Trail Agarre Essential",Trail,XL,94,15
+69,"Camiseta Trail Manga Larga 2026",Trail,S,43,5
+70,"Pantalon Pirata Trail Flex",Trail,M,37,4
+71,"Chaleco Cortavientos Trail Max",Trail,L,58,8
+72,"Top Deportivo Sujecion Media Pro",Yoga,XL,25,35
+73,"Legging Yoga Suave Aero",Yoga,L,31,55
+74,"Camiseta Holgada Yoga Urban",Yoga,S,25,13
+75,"Sudadera Ligera Yoga Lite",Yoga,M,45,44
+76,"Pantalon Corto Padel Essential",Padel,S,28,25
+77,"Polo Tecnico Padel 2026",Padel,XL,36,28
+78,"Falda Pantalon Padel Flex",Padel,XS,30,15
+79,"Sudadera Padel Confort Max",Padel,XL,37,1
+80,"Camiseta Tecnica Pro",Running,M,31,37
+81,"Camiseta Tirantes Aero",Running,S,17,45
+82,"Pantalon Corto Running Urban",Running,XL,22,4
+83,"Malla Larga Termica Lite",Running,L,51,4
+84,"Zapatilla Entreno Asfalto Essential",Running,S,84,42
+85,"Calcetines Compresion Alto 2026",Running,S,11,8
+86,"Cortavientos Ligero Flex",Running,L,72,36
+87,"Malla Corta Compresion Max",Gimnasio,XL,26,50
+88,"Camiseta Manga Corta Gym Pro",Gimnasio,XL,29,12
+89,"Pantalon Jogger Entreno Aero",Gimnasio,XL,29,27
+90,"Guantes Gimnasio Agarre Urban",Gimnasio,S,18,29
+91,"Cinturon Lumbar Entreno Lite",Gimnasio,L,19,41
+92,"Sudadera Capucha Gym Essential",Gimnasio,XL,37,25
+93,"Sudadera Termica Entreno 2026",Fitness,XS,43,55
+94,"Legging Cintura Alta Flex",Fitness,XL,29,12
+95,"Top Entreno Sujecion Alta Max",Fitness,M,28,27
+96,"Chaqueta Rompevientos Pro",Fitness,S,48,15
+97,"Camiseta Transpirable Fit Aero",Fitness,M,24,55
+98,"Pantalon Corto Futbol Urban",Futbol,XS,18,41
+99,"Camiseta Entreno Futbol Lite",Futbol,S,41,5
+100,"Espinilleras Ligeras Essential",Futbol,XS,13,31
+101,"Medias Futbol Altas 2026",Futbol,M,10,25
+102,"Chandal Entreno Futbol Flex",Futbol,M,47,0
+103,"Cortavientos Impermeable Max",Trail,XL,59,50
+104,"Zapatilla Trail Agarre Pro",Trail,XS,97,44
+105,"Camiseta Trail Manga Larga Aero",Trail,M,43,35
+106,"Pantalon Pirata Trail Urban",Trail,L,42,9
+107,"Chaleco Cortavientos Trail Lite",Trail,M,45,3
+108,"Top Deportivo Sujecion Media Essential",Yoga,XS,29,3
+109,"Legging Yoga Suave 2026",Yoga,S,31,3
+110,"Camiseta Holgada Yoga Flex",Yoga,M,26,58
+111,"Sudadera Ligera Yoga Max",Yoga,L,34,32
+112,"Pantalon Corto Padel Pro",Padel,M,30,4
+113,"Polo Tecnico Padel Aero",Padel,XS,26,55
+114,"Falda Pantalon Padel Urban",Padel,XL,30,60
+115,"Sudadera Padel Confort Lite",Padel,M,40,38
+116,"Camiseta Tecnica Essential",Running,S,32,26
+117,"Camiseta Tirantes 2026",Running,XL,24,33
+118,"Pantalon Corto Running Flex",Running,XL,35,13
+119,"Malla Larga Termica Max",Running,S,48,15
+120,"Zapatilla Entreno Asfalto Pro",Running,S,93,42
+121,"Calcetines Compresion Alto Aero",Running,L,11,20
+122,"Cortavientos Ligero Urban",Running,M,45,39
+123,"Malla Corta Compresion Lite",Gimnasio,XS,34,4
+124,"Camiseta Manga Corta Gym Essential",Gimnasio,S,20,16
+125,"Pantalon Jogger Entreno 2026",Gimnasio,XS,44,56
+126,"Guantes Gimnasio Agarre Flex",Gimnasio,S,23,23
+127,"Cinturon Lumbar Entreno Max",Gimnasio,L,21,53
+128,"Sudadera Capucha Gym Pro",Gimnasio,XS,51,39
+129,"Sudadera Termica Entreno Aero",Fitness,S,48,42
+130,"Legging Cintura Alta Urban",Fitness,M,30,42
+131,"Top Entreno Sujecion Alta Lite",Fitness,S,36,8
+132,"Chaqueta Rompevientos Essential",Fitness,L,43,6
+133,"Camiseta Transpirable Fit 2026",Fitness,XS,25,17
+134,"Pantalon Corto Futbol Flex",Futbol,XS,24,45
+135,"Camiseta Entreno Futbol Max",Futbol,S,27,40
+136,"Espinilleras Ligeras Pro",Futbol,M,16,16
+137,"Medias Futbol Altas Aero",Futbol,M,9,27
+138,"Chandal Entreno Futbol Urban",Futbol,XL,43,21
+139,"Cortavientos Impermeable Lite",Trail,XL,75,16
+140,"Zapatilla Trail Agarre Essential",Trail,XS,124,35
+141,"Camiseta Trail Manga Larga 2026",Trail,L,33,0
+142,"Pantalon Pirata Trail Flex",Trail,M,30,56
+143,"Chaleco Cortavientos Trail Max",Trail,XS,62,34
+144,"Top Deportivo Sujecion Media Pro",Yoga,XL,30,37
+145,"Legging Yoga Suave Aero",Yoga,M,28,8
+146,"Camiseta Holgada Yoga Urban",Yoga,S,24,57
+147,"Sudadera Ligera Yoga Lite",Yoga,M,48,13
+148,"Pantalon Corto Padel Essential",Padel,XS,22,6
+149,"Polo Tecnico Padel 2026",Padel,XS,38,56
+150,"Falda Pantalon Padel Flex",Padel,S,38,47
+151,"Sudadera Padel Confort Max",Padel,S,54,15
+152,"Camiseta Tecnica Pro",Running,M,39,51
+153,"Camiseta Tirantes Aero",Running,L,28,1
+154,"Pantalon Corto Running Urban",Running,XL,32,21
+155,"Malla Larga Termica Lite",Running,S,50,55
+156,"Zapatilla Entreno Asfalto Essential",Running,L,118,17
+157,"Calcetines Compresion Alto 2026",Running,M,15,6
+158,"Cortavientos Ligero Flex",Running,XL,71,54
+159,"Malla Corta Compresion Max",Gimnasio,XS,23,52
+160,"Camiseta Manga Corta Gym Pro",Gimnasio,S,22,52
+161,"Pantalon Jogger Entreno Aero",Gimnasio,S,31,42
+162,"Guantes Gimnasio Agarre Urban",Gimnasio,M,17,17
+163,"Cinturon Lumbar Entreno Lite",Gimnasio,L,34,17
+164,"Sudadera Capucha Gym Essential",Gimnasio,XS,49,25
+165,"Sudadera Termica Entreno 2026",Fitness,M,59,34
+166,"Legging Cintura Alta Flex",Fitness,M,43,7
+167,"Top Entreno Sujecion Alta Max",Fitness,L,24,16
+168,"Chaqueta Rompevientos Pro",Fitness,L,43,27
+169,"Camiseta Transpirable Fit Aero",Fitness,XS,27,20
+170,"Pantalon Corto Futbol Urban",Futbol,S,24,32
+171,"Camiseta Entreno Futbol Lite",Futbol,S,31,36
+172,"Espinilleras Ligeras Essential",Futbol,M,14,45
+173,"Medias Futbol Altas 2026",Futbol,XL,9,59
+174,"Chandal Entreno Futbol Flex",Futbol,S,64,60
+175,"Cortavientos Impermeable Max",Trail,M,79,12
+176,"Zapatilla Trail Agarre Pro",Trail,M,105,60
+177,"Camiseta Trail Manga Larga Aero",Trail,XL,42,39
+178,"Pantalon Pirata Trail Urban",Trail,XL,41,7
+179,"Chaleco Cortavientos Trail Lite",Trail,S,62,32
+180,"Top Deportivo Sujecion Media Essential",Yoga,S,28,20
+181,"Legging Yoga Suave 2026",Yoga,M,39,35
+182,"Camiseta Holgada Yoga Flex",Yoga,M,22,42
+183,"Sudadera Ligera Yoga Max",Yoga,XL,44,57
+184,"Pantalon Corto Padel Pro",Padel,XL,27,19
+185,"Polo Tecnico Padel Aero",Padel,S,34,0
+186,"Falda Pantalon Padel Urban",Padel,M,28,27
+187,"Sudadera Padel Confort Lite",Padel,XL,48,20
+188,"Camiseta Tecnica Essential",Running,XL,28,43
+189,"Camiseta Tirantes 2026",Running,XL,23,50
+190,"Pantalon Corto Running Flex",Running,M,23,5
+191,"Malla Larga Termica Max",Running,M,43,40
+192,"Zapatilla Entreno Asfalto Pro",Running,XL,90,52
+193,"Calcetines Compresion Alto Aero",Running,L,14,14
+194,"Cortavientos Ligero Urban",Running,XL,49,2
+195,"Malla Corta Compresion Lite",Gimnasio,XS,34,39
+196,"Camiseta Manga Corta Gym Essential",Gimnasio,S,24,56
+197,"Pantalon Jogger Entreno 2026",Gimnasio,XL,38,45
+198,"Guantes Gimnasio Agarre Flex",Gimnasio,XS,17,25
+199,"Cinturon Lumbar Entreno Max",Gimnasio,XL,20,44
+200,"Sudadera Capucha Gym Pro",Gimnasio,XS,55,55
+201,"Sudadera Termica Entreno Aero",Fitness,S,54,14
+202,"Legging Cintura Alta Urban",Fitness,M,41,44
+203,"Top Entreno Sujecion Alta Lite",Fitness,XS,28,35
+204,"Chaqueta Rompevientos Essential",Fitness,XL,66,7
+205,"Camiseta Transpirable Fit 2026",Fitness,S,20,29
+206,"Pantalon Corto Futbol Flex",Futbol,L,23,35
+207,"Camiseta Entreno Futbol Max",Futbol,XL,29,48
+208,"Espinilleras Ligeras Pro",Futbol,XL,17,46
+209,"Medias Futbol Altas Aero",Futbol,S,11,58
+210,"Chandal Entreno Futbol Urban",Futbol,M,56,10
+211,"Cortavientos Impermeable Lite",Trail,L,84,28
+212,"Zapatilla Trail Agarre Essential",Trail,L,125,53
+213,"Camiseta Trail Manga Larga 2026",Trail,XS,31,49
+214,"Pantalon Pirata Trail Flex",Trail,S,37,15
+215,"Chaleco Cortavientos Trail Max",Trail,S,49,45
+216,"Top Deportivo Sujecion Media Pro",Yoga,M,22,21
+217,"Legging Yoga Suave Aero",Yoga,L,42,5
+218,"Camiseta Holgada Yoga Urban",Yoga,L,22,24
+219,"Sudadera Ligera Yoga Lite",Yoga,S,34,13
+220,"Pantalon Corto Padel Essential",Padel,XS,24,21
+221,"Polo Tecnico Padel 2026",Padel,L,32,3
+222,"Falda Pantalon Padel Flex",Padel,M,36,24
+223,"Sudadera Padel Confort Max",Padel,XS,54,1
+224,"Camiseta Tecnica Pro",Running,S,27,0
+225,"Camiseta Tirantes Aero",Running,S,20,24
+226,"Pantalon Corto Running Urban",Running,M,29,47
+227,"Malla Larga Termica Lite",Running,XL,50,57
+228,"Zapatilla Entreno Asfalto Essential",Running,L,99,17
+229,"Calcetines Compresion Alto 2026",Running,XS,13,24
+230,"Cortavientos Ligero Flex",Running,S,65,51
+231,"Malla Corta Compresion Max",Gimnasio,M,30,53
+232,"Camiseta Manga Corta Gym Pro",Gimnasio,L,30,39
+233,"Pantalon Jogger Entreno Aero",Gimnasio,XS,28,25
+234,"Guantes Gimnasio Agarre Urban",Gimnasio,S,19,1
+235,"Cinturon Lumbar Entreno Lite",Gimnasio,XS,29,8
+236,"Sudadera Capucha Gym Essential",Gimnasio,M,39,16
+237,"Sudadera Termica Entreno 2026",Fitness,L,43,29
+238,"Legging Cintura Alta Flex",Fitness,XL,31,56
+239,"Top Entreno Sujecion Alta Max",Fitness,XS,26,60
+240,"Chaqueta Rompevientos Pro",Fitness,S,47,5
+241,"Camiseta Transpirable Fit Aero",Fitness,M,18,34
+242,"Pantalon Corto Futbol Urban",Futbol,M,29,22
+243,"Camiseta Entreno Futbol Lite",Futbol,L,37,49
+244,"Espinilleras Ligeras Essential",Futbol,S,11,1
+245,"Medias Futbol Altas 2026",Futbol,XS,10,1
+246,"Chandal Entreno Futbol Flex",Futbol,L,47,8
+247,"Cortavientos Impermeable Max",Trail,L,76,36
+248,"Zapatilla Trail Agarre Pro",Trail,L,107,16
+249,"Camiseta Trail Manga Larga Aero",Trail,XS,29,38
+250,"Pantalon Pirata Trail Urban",Trail,M,42,49
+251,"Chaleco Cortavientos Trail Lite",Trail,S,63,6
+252,"Top Deportivo Sujecion Media Essential",Yoga,XL,19,19
+253,"Legging Yoga Suave 2026",Yoga,XS,38,24
+254,"Camiseta Holgada Yoga Flex",Yoga,XS,33,12
+255,"Sudadera Ligera Yoga Max",Yoga,XS,42,53
+256,"Pantalon Corto Padel Pro",Padel,L,22,44
+257,"Polo Tecnico Padel Aero",Padel,L,39,38
+258,"Falda Pantalon Padel Urban",Padel,L,35,36
+259,"Sudadera Padel Confort Lite",Padel,XL,42,27
+260,"Camiseta Tecnica Essential",Running,M,27,32
+261,"Camiseta Tirantes 2026",Running,L,21,54
+262,"Pantalon Corto Running Flex",Running,L,33,6
+263,"Malla Larga Termica Max",Running,XL,54,40
+264,"Zapatilla Entreno Asfalto Pro",Running,XS,112,27
+265,"Calcetines Compresion Alto Aero",Running,XS,14,41
+266,"Cortavientos Ligero Urban",Running,M,63,58
+267,"Malla Corta Compresion Lite",Gimnasio,XL,31,29
+268,"Camiseta Manga Corta Gym Essential",Gimnasio,XL,29,37
+269,"Pantalon Jogger Entreno 2026",Gimnasio,XS,33,15
+270,"Guantes Gimnasio Agarre Flex",Gimnasio,XS,16,28
+271,"Cinturon Lumbar Entreno Max",Gimnasio,S,30,36
+272,"Sudadera Capucha Gym Pro",Gimnasio,XL,50,21
+273,"Sudadera Termica Entreno Aero",Fitness,L,47,20
+274,"Legging Cintura Alta Urban",Fitness,XL,34,22
+275,"Top Entreno Sujecion Alta Lite",Fitness,S,27,56
+276,"Chaqueta Rompevientos Essential",Fitness,L,60,17
+277,"Camiseta Transpirable Fit 2026",Fitness,XL,18,60
+278,"Pantalon Corto Futbol Flex",Futbol,L,18,46
+279,"Camiseta Entreno Futbol Max",Futbol,XS,33,48
+280,"Espinilleras Ligeras Pro",Futbol,XS,18,41
+281,"Medias Futbol Altas Aero",Futbol,L,12,50
+282,"Chandal Entreno Futbol Urban",Futbol,M,45,14
+283,"Cortavientos Impermeable Lite",Trail,XL,77,19
+284,"Zapatilla Trail Agarre Essential",Trail,S,114,30
+285,"Camiseta Trail Manga Larga 2026",Trail,M,35,27
+286,"Pantalon Pirata Trail Flex",Trail,L,39,22
+287,"Chaleco Cortavientos Trail Max",Trail,XL,50,19
+288,"Top Deportivo Sujecion Media Pro",Yoga,XL,22,46
+289,"Legging Yoga Suave Aero",Yoga,XL,31,47
+290,"Camiseta Holgada Yoga Urban",Yoga,M,33,44
+291,"Sudadera Ligera Yoga Lite",Yoga,S,35,47
+292,"Pantalon Corto Padel Essential",Padel,L,22,37
+293,"Polo Tecnico Padel 2026",Padel,XS,35,6
+294,"Falda Pantalon Padel Flex",Padel,XL,28,23
+295,"Sudadera Padel Confort Max",Padel,XS,42,45
+296,"Camiseta Tecnica Pro",Running,L,22,2
+297,"Camiseta Tirantes Aero",Running,M,24,44
+298,"Pantalon Corto Running Urban",Running,L,30,48
+299,"Malla Larga Termica Lite",Running,XS,34,0
+300,"Zapatilla Entreno Asfalto Essential",Running,M,87,30
+301,"Calcetines Compresion Alto 2026",Running,M,12,3
+302,"Cortavientos Ligero Flex",Running,L,73,30
+303,"Malla Corta Compresion Max",Gimnasio,L,31,25
+304,"Camiseta Manga Corta Gym Pro",Gimnasio,XS,19,40
+305,"Pantalon Jogger Entreno Aero",Gimnasio,M,28,9
+306,"Guantes Gimnasio Agarre Urban",Gimnasio,L,24,5
+307,"Cinturon Lumbar Entreno Lite",Gimnasio,M,20,48
+308,"Sudadera Capucha Gym Essential",Gimnasio,XL,48,50
+309,"Sudadera Termica Entreno 2026",Fitness,S,40,33
+310,"Legging Cintura Alta Flex",Fitness,S,33,28
+311,"Top Entreno Sujecion Alta Max",Fitness,M,34,27
+312,"Chaqueta Rompevientos Pro",Fitness,L,56,3
+313,"Camiseta Transpirable Fit Aero",Fitness,XS,30,6
+314,"Pantalon Corto Futbol Urban",Futbol,XL,25,16
+315,"Camiseta Entreno Futbol Lite",Futbol,M,24,15
+316,"Espinilleras Ligeras Essential",Futbol,S,17,10
+317,"Medias Futbol Altas 2026",Futbol,M,11,44
+318,"Chandal Entreno Futbol Flex",Futbol,XS,57,2
+319,"Cortavientos Impermeable Max",Trail,XL,60,18
+320,"Zapatilla Trail Agarre Pro",Trail,M,131,4
+321,"Camiseta Trail Manga Larga Aero",Trail,L,30,16
+322,"Pantalon Pirata Trail Urban",Trail,XL,39,51
+323,"Chaleco Cortavientos Trail Lite",Trail,L,49,34
+324,"Top Deportivo Sujecion Media Essential",Yoga,XL,28,58
+325,"Legging Yoga Suave 2026",Yoga,S,41,4
+326,"Camiseta Holgada Yoga Flex",Yoga,S,22,19
+327,"Sudadera Ligera Yoga Max",Yoga,XL,45,36
+328,"Pantalon Corto Padel Pro",Padel,XL,24,29
+329,"Polo Tecnico Padel Aero",Padel,S,30,25
+330,"Falda Pantalon Padel Urban",Padel,S,31,31
+331,"Sudadera Padel Confort Lite",Padel,M,37,2
+332,"Camiseta Tecnica Essential",Running,L,34,38
+333,"Camiseta Tirantes 2026",Running,XL,17,14
+334,"Pantalon Corto Running Flex",Running,S,33,36
+335,"Malla Larga Termica Max",Running,M,53,48
+336,"Zapatilla Entreno Asfalto Pro",Running,L,119,36
+337,"Calcetines Compresion Alto Aero",Running,M,14,11
+338,"Cortavientos Ligero Urban",Running,XL,60,28
+339,"Malla Corta Compresion Lite",Gimnasio,XS,22,37
+340,"Camiseta Manga Corta Gym Essential",Gimnasio,S,26,31
+341,"Pantalon Jogger Entreno 2026",Gimnasio,S,36,26
+342,"Guantes Gimnasio Agarre Flex",Gimnasio,L,16,6
+343,"Cinturon Lumbar Entreno Max",Gimnasio,L,23,44
+344,"Sudadera Capucha Gym Pro",Gimnasio,XS,41,60
+345,"Sudadera Termica Entreno Aero",Fitness,S,55,35
+346,"Legging Cintura Alta Urban",Fitness,S,34,20
+347,"Top Entreno Sujecion Alta Lite",Fitness,L,26,49
+348,"Chaqueta Rompevientos Essential",Fitness,XL,65,52
+349,"Camiseta Transpirable Fit 2026",Fitness,XL,27,34
+350,"Pantalon Corto Futbol Flex",Futbol,S,22,12
+351,Camiseta,Tennis,L,40,20
+352,Camiseta,Tennis,L,40,20
