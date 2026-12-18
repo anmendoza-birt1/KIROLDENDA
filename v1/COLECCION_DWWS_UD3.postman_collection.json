@@ -1,0 +1,161 @@
+{
+  "info": {
+    "_postman_id": "ce5079f6-9b2a-4075-91b6-d589710f9979",
+    "name": "COLECCION_DWWS_UD3",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60293385",
+    "_collection_link": "https://go.postman.co/collection/60293385-ce5079f6-9b2a-4075-91b6-d589710f9979?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GET/1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://kiroldenda-2.onrender.com/kiroldenda-api/v1/public/prenda/get/1",
+          "protocol": "https",
+          "host": [
+            "kiroldenda-2",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "kiroldenda-api",
+            "v1",
+            "public",
+            "prenda",
+            "get",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://kiroldenda-2.onrender.com/kiroldenda-api/v1/public/prenda/get",
+          "protocol": "https",
+          "host": [
+            "kiroldenda-2",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "kiroldenda-api",
+            "v1",
+            "public",
+            "prenda",
+            "get"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CREATE",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n{\r\n    \"nombre\": \"Camiseta Trail Running\",\r\n    \"categoria\": \"Running\",\r\n    \"talla\": \"L\",\r\n    \"precio\": 35,\r\n    \"stock\": 20\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://kiroldenda-2.onrender.com/kiroldenda-api/v1/public/prenda/create",
+          "protocol": "https",
+          "host": [
+            "kiroldenda-2",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "kiroldenda-api",
+            "v1",
+            "public",
+            "prenda",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n{\r\n    \"nombre\": \"Cinturón Running Pro\",\r\n    \"categoria\": \"Running\",\r\n    \"talla\": \"M\",\r\n    \"precio\": 32,\r\n    \"stock\": 15\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://kiroldenda-2.onrender.com/kiroldenda-api/v1/public/prenda/update/1",
+          "protocol": "https",
+          "host": [
+            "kiroldenda-2",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "kiroldenda-api",
+            "v1",
+            "public",
+            "prenda",
+            "update",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "\r\n{\r\n    \"nombre\": \"Cinturón Running Pro\",\r\n    \"categoria\": \"Running\",\r\n    \"talla\": \"M\",\r\n    \"precio\": 32,\r\n    \"stock\": 15\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://kiroldenda-2.onrender.com/kiroldenda-api/v1/public/prenda/delete/15",
+          "protocol": "https",
+          "host": [
+            "kiroldenda-2",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "kiroldenda-api",
+            "v1",
+            "public",
+            "prenda",
+            "delete",
+            "15"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
