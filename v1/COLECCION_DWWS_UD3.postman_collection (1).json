@@ -38,19 +38,19 @@
         "method": "GET",
         "header": [],
         "url": {
-          "raw": "https://kiroldenda-2.onrender.com/kiroldenda-api/v1/public/prenda/get",
-          "protocol": "https",
+          "raw": "http://localhost:8080/kiroldenda-api/v1/public/prenda/get/1",
+          "protocol": "http",
           "host": [
-            "kiroldenda-2",
-            "onrender",
-            "com"
+            "localhost"
           ],
+          "port": "8080",
           "path": [
             "kiroldenda-api",
             "v1",
             "public",
             "prenda",
-            "get"
+            "get",
+            "1"
           ]
         }
       },
@@ -59,7 +59,7 @@
     {
       "name": "CREATE",
       "request": {
-        "method": "GET",
+        "method": "POST",
         "header": [],
         "body": {
           "mode": "raw",
@@ -92,7 +92,7 @@
     {
       "name": "PUT",
       "request": {
-        "method": "GET",
+        "method": "PUT",
         "header": [],
         "body": {
           "mode": "raw",
@@ -126,7 +126,7 @@
     {
       "name": "DELETE",
       "request": {
-        "method": "GET",
+        "method": "DELETE",
         "header": [],
         "body": {
           "mode": "raw",
